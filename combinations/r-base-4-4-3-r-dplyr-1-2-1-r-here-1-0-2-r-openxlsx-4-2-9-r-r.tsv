@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+r-base=4.4.3,r-dplyr=1.2.1,r-here=1.0.2,r-openxlsx=4.2.9,r-rcolorbrewer=1.1_3,r-readxl=1.6.0,r-tibble=3.3.1		0
