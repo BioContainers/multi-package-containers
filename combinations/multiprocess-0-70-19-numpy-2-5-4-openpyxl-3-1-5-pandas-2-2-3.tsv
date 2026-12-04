@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+multiprocess=0.70.19,numpy=2.5.4,openpyxl=3.1.5,pandas=2.2.3,pyfiglet=1.0.3,pygbif=0.6.5,python=3.12,pyworms=0.3.0,pyyaml=6.0.3,requests=2.34.2,rich=15.0.0		0
