@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+ms2rescore=4.0.2,ms2pip=4.2	quay.io/bioconda/base-glibc-debian-bash:latest	0
