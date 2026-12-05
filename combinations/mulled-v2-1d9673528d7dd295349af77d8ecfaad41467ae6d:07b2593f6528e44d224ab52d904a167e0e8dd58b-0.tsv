@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+medaka=2.3.0,scipy=1.18.1	quay.io/bioconda/base-glibc-busybox-bash:latest	0
