@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+viennarna=1.8.5,ucsc-fatotwobit=502,pipmir=1.1,samtools=1.25	quay.io/bioconda/base-glibc-busybox-bash:latest	0
