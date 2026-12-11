@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+python=3.13,zip=3.0,unzip=6.0,montreal-forced-aligner=3.4.4	quay.io/bioconda/base-glibc-busybox-bash:latest	0
