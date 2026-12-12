@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+diamond=2.2.8,proteinortho=6.3.8,last=1639,ucsc-blat=481,blast=2.16.0,mmseqs2=17.b804f	quay.io/bioconda/base-glibc-busybox-bash:latest	0
