@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+pyarrow=23.0.1,easypqp=0.1.59,easypqp-rs=0.1.13	quay.io/bioconda/base-glibc-debian-bash:latest	0
