@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+delly=1.7.2,bcftools=1.22	quay.io/bioconda/base-glibc-busybox-bash:latest	0
