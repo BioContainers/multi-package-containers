@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+scanpy=1.13.0,colour-science=0.4.7,anndata=0.14.0,python-igraph=1.0.0,easy_vitessce=0.0.12,uvicorn=0.54.0,kerchunk=0.2.10	quay.io/bioconda/base-glibc-busybox-bash:latest	0
