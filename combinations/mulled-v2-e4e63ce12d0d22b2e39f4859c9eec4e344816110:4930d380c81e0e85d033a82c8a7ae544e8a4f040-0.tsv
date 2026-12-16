@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+mmseqs2=16.747c6,semibin=2.6.2,safetensors=0.8.0	quay.io/bioconda/base-glibc-busybox-bash:latest	0
