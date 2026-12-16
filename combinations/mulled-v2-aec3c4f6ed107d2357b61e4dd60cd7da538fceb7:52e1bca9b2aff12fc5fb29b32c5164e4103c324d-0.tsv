@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+gwyddionpy=0.1.2,pynxtools-spm=0.5.3,gwyconvert=0.1.2,pynxtools=0.17.1	quay.io/bioconda/base-glibc-busybox-bash:latest	0
