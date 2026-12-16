@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+tiddit=3.10.0,gawk=5.4.2	quay.io/bioconda/base-glibc-busybox-bash:latest	0
