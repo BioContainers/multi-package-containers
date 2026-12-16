@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+scikit-learn=1.10.0,scanpy=1.13.0,illico=0.7.1,anndata=0.14.0	quay.io/bioconda/base-glibc-busybox-bash:latest	0
