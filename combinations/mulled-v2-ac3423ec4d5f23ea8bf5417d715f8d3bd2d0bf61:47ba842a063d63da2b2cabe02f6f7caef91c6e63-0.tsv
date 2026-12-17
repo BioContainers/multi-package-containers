@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+fontconfig=2.15.0,font-ttf-dejavu-sans-mono=2.37,damageprofiler=0.4.9,samtools=1.25	quay.io/bioconda/base-glibc-busybox-bash:latest	0
