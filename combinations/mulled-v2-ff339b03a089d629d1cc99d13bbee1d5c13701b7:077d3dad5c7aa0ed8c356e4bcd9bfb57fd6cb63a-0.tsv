@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+sequencetools=1.6.0.0,samtools=1.25	quay.io/bioconda/base-glibc-busybox-bash:latest	0
