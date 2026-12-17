@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+samtools=1.21,bwa=0.7.17,circularmapper=1.93.5	quay.io/bioconda/base-glibc-busybox-bash:latest	0
