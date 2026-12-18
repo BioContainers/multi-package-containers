@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+openjdk=27.0.1.1,which=2.25,racon=1.5.0,pilon=1.24,tgsgapcloser=1.2.1,samtools=1.25	quay.io/bioconda/base-glibc-busybox-bash:latest	0
