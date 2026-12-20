@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+numpy=1.23.5,bacphlip=0.9.6,hmmer=3.4	quay.io/bioconda/base-glibc-busybox-bash:latest	0
