@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+libxslt=1.1.45,kraken-ocr=7.3	quay.io/bioconda/base-glibc-busybox-bash:latest	0
