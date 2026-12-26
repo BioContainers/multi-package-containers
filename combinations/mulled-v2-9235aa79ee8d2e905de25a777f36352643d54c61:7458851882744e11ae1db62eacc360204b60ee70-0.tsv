@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+bioconductor-singlecellexperiment=1.32.0,r-jsonlite=2.0.0,r-seuratobject=5.4.0,bioconductor-dominosignal=1.4.1	quay.io/bioconda/base-glibc-busybox-bash:latest	0
