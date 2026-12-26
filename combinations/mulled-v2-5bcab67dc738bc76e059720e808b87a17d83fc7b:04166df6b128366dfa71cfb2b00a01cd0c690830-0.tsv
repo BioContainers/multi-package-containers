@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+netcdf4=1.6.5,cartopy=0.23.0,cmocean=4.0.3,matplotlib=3.9.2,pandas=2.2.2,numpy=1.26.4	quay.io/bioconda/base-glibc-busybox-bash:latest	0
