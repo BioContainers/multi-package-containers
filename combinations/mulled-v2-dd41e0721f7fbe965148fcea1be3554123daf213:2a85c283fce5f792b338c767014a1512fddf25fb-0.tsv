@@ -1,0 +1,2 @@
+#targets	base_image	image_build
+ms2deepscore=0.5.0,ms2query=1.2.3	quay.io/bioconda/base-glibc-busybox-bash:latest	0
